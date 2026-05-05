@@ -1,0 +1,243 @@
+    <!DOCTYPE html>
+    <html lang="ar" dir="rtl">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>دليل فعاليات الجامعة الافتراضية</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css">
+        <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+
+        <link rel="stylesheet" href="assets/css/style.css">
+    </head>
+    <body>
+        <!-- شريط التنقل -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+    <div class="container">
+        <!-- اللوغو -->
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
+            <img src="assets/img/logo2.png" alt="Logo" width="60" class="me-2">
+            <span class="fw-bold">دليل الفعاليات</span>
+        </a>
+        
+        <!-- زر القائمة  -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- روابط القائمة -->
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link active" href="index.html">الرئيسية</a></li>
+                <li class="nav-item"><a class="nav-link" href="events.html">الفعاليات</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">عن الدليل</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">اتصل بنا</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+<main class="events-page py-5">
+<div class="container">
+        <!-- عنوان الصفحة -->
+        <div class="text-center mb-5">
+            <h1 class="fw-bold" style="color: var(--primary);">اكتشف الفعاليات الجامعية</h1>
+            <p class="text-muted">ابحث عن ورشات العمل، الندوات، والأنشطة الرياضية في مكان واحد</p>
+        </div>
+
+ <!-- شريط أدوات البحث والفلترة المطور -->
+<div class="filter-bar p-4 mb-5 shadow-sm border-0 bg-white" style="border-radius: 20px;">
+    <div class="row g-3 align-items-end">
+        <!-- البحث بالاسم -->
+        <div class="col-md-3">
+            <label class="form-label small fw-bold">ابحث عن فعالية</label>
+            <input type="text" id="eventSearch" class="form-control rounded-pill" placeholder="🔍 اسم الفعالية...">
+        </div>
+        
+        <!-- الفلترة بالتصنيف -->
+        <div class="col-md-3">
+            <label class="form-label small fw-bold">التصنيف</label>
+            <select class="form-select rounded-pill" id="categoryFilter">
+                <option value="all">كل التصنيفات</option>
+                <option value="tech">تقنية</option>
+                <option value="sport">رياضة</option>
+                <option value="art">ثقافي</option>
+            </select>
+        </div>
+
+        <!-- الفلترة بالموقع  -->
+        <div class="col-md-3">
+            <label class="form-label small fw-bold">الموقع</label>
+            <select class="form-select rounded-pill" id="locationFilter">
+                <option value="all">كل المواقع</option>
+                <option value="campus">حرم الجامعة</option>
+                <option value="online">أونلاين</option>
+                <option value="stadium">الملعب البلدي</option>
+            </select>
+        </div>
+
+        <!-- الفلترة بالتاريخ -->
+        <div class="col-md-3">
+            <label class="form-label small fw-bold">التاريخ</label>
+            <input type="date" id="dateFilter" class="form-control rounded-pill">
+        </div>
+    </div>
+</div>
+<div class="row g-4" id="eventsGrid">
+    
+<!-- ورشة عمل التصميم الرقمي -->
+<div class="col-md-4 event-item" data-category="tech" data-location="campus" data-date="2026-06-10">
+    <div class="event-card-v2">
+        <div class="card-img-wrap">
+            <img src="assets/img/ICDL.png" class="w-100">
+            <span class="category-tag bg-primary text-white">تقني</span>
+        </div>
+        <div class="p-4">
+            <div class="text-muted small mb-2">📅 10 حزيران، 2026 | 📍 حرم الجامعة</div>
+            <h5 class="fw-bold">ورشة عمل التصميم الرقمي</h5>
+            <p class="text-muted small">تعلم أساسيات التصميم ببرامج Adobe لإنشاء هوية بصرية.</p>
+            <div class="d-flex justify-content-between align-items-center mt-3">
+                <a href="event.html" class="btn btn-outline-primary btn-sm rounded-pill">التفاصيل</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!--  نهائي دوري الكليات -->
+<div class="col-md-4 event-item" data-category="sport" data-location="stadium" data-date="2026-06-12">
+    <div class="event-card-v2">
+        <div class="card-img-wrap">
+            <img src="assets/img/football.png" class="w-100">
+            <span class="category-tag bg-success text-white">رياضي</span>
+        </div>
+        <div class="p-4">
+            <div class="text-muted small mb-2">📅 12 حزيران، 2026 | 📍 الملعب البلدي</div>
+            <h5 class="fw-bold">نهائي دوري الكليات</h5>
+            <p class="text-muted small">المباراة الحاسمة بين فريق كلية الهندسة وكلية الاقتصاد.</p>
+            <div class="d-flex justify-content-between align-items-center mt-3">
+                <a href="event.html" class="btn btn-outline-primary btn-sm rounded-pill">التفاصيل</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!--  نادي القراءة الجامعي -->
+<div class="col-md-4 event-item" data-category="art" data-location="campus" data-date="2026-06-15">
+    <div class="event-card-v2">
+        <div class="card-img-wrap">
+            <img src="assets/img/Read.png" class="w-100">
+            <span class="category-tag bg-warning text-dark">ثقافي</span>
+        </div>
+        <div class="p-4">
+            <div class="text-muted small mb-2">📅 15 حزيران، 2026 | 📍 المكتبة المركزية</div>
+            <h5 class="fw-bold">نادي القراءة الجامعي</h5>
+            <p class="text-muted small">جلسة نقاشية ممتعة حول أكثر الروايات العالمية تأثيراً.</p>
+            <div class="d-flex justify-content-between align-items-center mt-3">
+                <a href="event.html" class="btn btn-outline-primary btn-sm rounded-pill">التفاصيل</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!--  ندوة الذكاء الاصطناعي -->
+<div class="col-md-4 event-item" data-category="tech" data-location="online" data-date="2026-06-18">
+    <div class="event-card-v2">
+        <div class="card-img-wrap">
+            <img src="assets/img/ai.png" class="w-100">
+            <span class="category-tag bg-primary text-white">تقني</span>
+        </div>
+        <div class="p-4">
+            <div class="text-muted small mb-2">📅 18 حزيران، 2026 | 🌐 أونلاين</div>
+            <h5 class="fw-bold">مستقبل الذكاء الاصطناعي</h5>
+            <p class="text-muted small">ندوة حول تأثير AI على سوق العمل والفرص الجديدة.</p>
+            <div class="d-flex justify-content-between align-items-center mt-3">
+                <a href="event.html" class="btn btn-outline-primary btn-sm rounded-pill">التفاصيل</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!--  ماراثون الجامعة السنوي -->
+<div class="col-md-4 event-item" data-category="sport" data-location="stadium" data-date="2026-06-20">
+    <div class="event-card-v2">
+        <div class="card-img-wrap">
+            <img src="assets/img/run.png" class="w-100">
+            <span class="category-tag bg-success text-white">رياضي</span>
+        </div>
+        <div class="p-4">
+            <div class="text-muted small mb-2">📅 20 حزيران، 2026 | 📍 مضمار الجامعة</div>
+            <h5 class="fw-bold">ماراثون الجري الطلابي</h5>
+            <p class="text-muted small">سباق مفتوح لجميع الطلاب والموظفين لتشجيع الرياضة.</p>
+            <div class="d-flex justify-content-between align-items-center mt-3">
+                <a href="event.html" class="btn btn-outline-primary btn-sm rounded-pill">التفاصيل</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!--  مهرجان الألوان للفنون -->
+<div class="col-md-4 event-item" data-category="art" data-location="campus" data-date="2026-06-22">
+    <div class="event-card-v2">
+        <div class="card-img-wrap">
+            <img src="assets/img/music.png" class="w-100">
+            <span class="category-tag bg-warning text-dark">ثقافي</span>
+        </div>
+        <div class="p-4">
+            <div class="text-muted small mb-2">📅 22 حزيران، 2026 | 📍 المسرح الروماني</div>
+            <h5 class="fw-bold">مهرجان الموسيقى والألوان</h5>
+            <p class="text-muted small">أمسية فنية تجمع بين الرسم الحي والموسيقى الكلاسيكية.</p>
+            <div class="d-flex justify-content-between align-items-center mt-3">
+                <a href="event.html" class="btn btn-outline-primary btn-sm rounded-pill">التفاصيل</a>
+            </div>
+        </div>
+    </div>
+</div>
+</main>
+
+</div>
+<!-- تذييل الصفحة (Footer) -->
+<footer class="main-footer bg-dark text-white py-5">
+    <div class="container">
+        <div class="row g-4">
+            
+            <!-- عمود معلومات التواصل -->
+            <div class="col-md-4">
+                <h5 class="footer-title">تواصل معنا</h5>
+                <ul class="list-unstyled mt-3">
+                    <li>📍 دمشق، المزة، جامعة دمشق</li>
+                    <li>📞 011-1234567</li>
+                    <li>✉️ info@events-guide.edu</li>
+                </ul>
+            </div>
+
+            <!-- عمود روابط سريعة -->
+            <div class="col-md-4">
+                <h5 class="footer-title">روابط هامة</h5>
+                <ul class="list-unstyled mt-3">
+                    <li><a href="index.html" class="footer-link">الرئيسية</a></li>
+                    <li><a href="events.html" class="footer-link">كل الفعاليات</a></li>
+                    <li><a href="about.html" class="footer-link">عن الجامعة</a></li>
+                </ul>
+            </div>
+
+            <!-- عمود السوشيال ميديا -->
+            <div class="col-md-4">
+                <h5 class="footer-title">تابعنا على</h5>
+                <div class="social-icons mt-3">
+                    <a href="https://www.facebook.com/share/1CwwYY4NuQ/" class="social-btn">Facebook</a>
+                    <a href="https://www.instagram.com/svu22333?igsh=ZWIydzlkNDZrdXBs" class="social-btn">Instagram</a>
+                    <a href="#" class="social-btn">Telegram</a>
+                </div>
+            </div>
+
+        </div>
+
+        <hr class="my-4 border-secondary">
+
+        <!-- حقوق النشر -->
+        <div class="text-center">
+            <p class="mb-0">جميع الحقوق محفوظة &copy; 2026 | تصميم فريق المشروع الجامعي</p>
+        </div>
+    </div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

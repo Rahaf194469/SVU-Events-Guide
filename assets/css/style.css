@@ -1,0 +1,305 @@
+:root {
+    --primary: #1e5494;   
+    --secondary: #c4a457; 
+}
+
+/* تنسيق عام */
+body {
+    font-family: 'Cairo', sans-serif;
+    background-color: #f8f9fa;
+}
+.navbar {
+    /* تدرج لوني انسيابي من أزرق الجامعة للون أغمق */
+    background: linear-gradient(135deg, #1e5494 0%, #0c213a 100%);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    border-bottom: 3px solid var(--secondary); /* خط ذهبي نحيف أسفل الناف بار */
+    padding: 15px 0;
+}
+
+/* عنوان القسم الرئيسي */
+.main-title {
+    color: var(--primary);
+    border-bottom: 3px solid var(--secondary);
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* تنسيق بطاقة الشخص */
+.user-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    text-align: center;
+    transition: 0.3s; /* سرعة الحركة عند مرور الماوس */
+}
+
+/* تأثير عند تمرير الماوس فوق البطاقة */
+.user-card:hover {
+    border-color: var(--secondary);
+    transform: translateY(-5px); /* ترتفع قليلاً */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* اسم الشخص */
+.user-name {
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: var(--primary);
+}
+
+/* الرقم الجامعي */
+.user-id {
+    color: #777;
+    font-size: 0.9rem;
+}
+/* تنسيق السلايدر الاحترافي */
+.week-events-title {
+    color: var(--primary);
+    font-weight: 800;
+    font-size: 1.8rem;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+/* إضافة خط صغير تحت العنوان لزيادة الجمالية */
+.week-events-title::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background-color: var(--secondary);
+    border-radius: 2px;
+}
+.custom-slider {
+    border-radius: 25px; /* حواف دائرية ناعمة */
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2); /* ظل تحت السلايدر ليعطيه عمق */
+    border: 4px solid white; /* إطار أبيض أنيق */
+}
+
+.custom-slider img {
+    height: 450px; /* طول ثابت ومناسب */
+    object-fit: cover; /* لكي لا تتمايل الصورة */
+    filter: brightness(0.9); /* تقليل السطوع قليلاً لجمالية أكثر */
+}
+
+/* طبقة تدرج لوني (Shadow Overlay) في أسفل الصورة */
+.slider-overlay {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 50%;
+    background: linear-gradient(transparent, rgba(0,0,0,0.7)); /* تدرج من الشفاف للأسود */
+}
+
+/* تنسيق الخط فوق الصورة */
+.carousel-caption {
+    z-index: 2; /* ليكون فوق الطبقة السوداء */
+    bottom: 30px;
+}
+
+.carousel-caption h5 {
+    font-size: 2rem;
+    font-weight: bold;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.5); /* ظل للنص */
+    color: var(--secondary);
+}
+
+/* تحسين شكل الأسهم */
+.carousel-control-prev-icon, .carousel-control-next-icon {
+    background-color: rgba(30, 84, 148, 0.7); /* لون أزرق الجامعة شفاف */
+    border-radius: 50%;
+    padding: 20px;
+}
+
+/* عنوان القسم */
+.category-title {
+    color: var(--primary);
+    font-weight: bold;
+    position: relative;
+    display: inline-block;
+}
+
+/* حاوي الأزرار */
+.category-wrap {
+    display: flex;
+    justify-content: center;
+    gap: 15px; /* مسافة بين الأزرار */
+    flex-wrap: wrap; /* لتترتب تحت بعضها في الموبايل */
+}
+
+/* تنسيق الزر الواحد */
+.cat-btn {
+    background: white;
+    border: 2px solid var(--primary);
+    color: var(--primary);
+    padding: 10px 25px;
+    border-radius: 50px; /* شكل بيضوي */
+    font-weight: bold;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+/* تأثير عند مرور الماوس */
+.cat-btn:hover {
+    background-color: var(--primary);
+    color: white;
+    transform: scale(1.1); /* يكبر قليلاً */
+    box-shadow: 0 5px 15px rgba(30, 84, 148, 0.2);
+}
+/* تنسيق كرت الفعالية */
+.event-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    border: 1px solid #eee;
+    transition: 0.3s;
+}
+
+/* حركة الكرت عند المرور بالماوس */
+.event-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.event-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.event-body {
+    padding: 20px;
+}
+
+.event-name {
+    color: var(--primary);
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.event-info {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.event-link {
+    text-decoration: none;
+    color: var(--secondary);
+    font-weight: bold;
+    font-size: 0.85rem;
+}
+
+.event-link:hover {
+    text-decoration: underline;
+}
+/* تذييل الصفحة الإبداعي */
+.main-footer {
+    /* تدرج عكسي يعطي عمق للموقع */
+    background: linear-gradient(180deg, #0c213a 0%, #050d18 100%) !important;
+    position: relative;
+    overflow: hidden;
+}
+
+/* إضافة لمسة ضوئية خلف التذييل (اختياري لجمالية أكثر) */
+.main-footer::before {
+    content: "";
+    position: absolute;
+    top: -50px;
+    left: -50px;
+    width: 200px;
+    height: 200px;
+    background: var(--secondary);
+    filter: blur(150px);
+    opacity: 0.1;
+    pointer-events: none;
+}
+
+/* تنسيق أزرار السوشيال ميديا لتكون أكثر إبداعاً */
+.social-link {
+    width: 40px;
+    height: 40px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 12px; /* زوايا ناعمة */
+    color: var(--secondary);
+    text-decoration: none;
+    margin: 0 5px;
+    transition: 0.4s;
+    border: 1px solid rgba(196, 164, 87, 0.2);
+}
+
+.social-link:hover {
+    background: var(--secondary);
+    color: #0c213a;
+    transform: translateY(-5px) rotate(8deg); /* حركة التفاف بسيطة */
+}
+/* خلفية بار البحث */
+.filter-bar {
+    background: white;
+    border-radius: 20px;
+    border: 1px solid rgba(0,0,0,0.05);
+}
+
+/* تصميم الكرت المطور */
+.event-card-v2 {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.4s;
+    border: 1px solid #eee;
+    height: 100%;
+}
+
+.event-card-v2:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+.card-img-wrap {
+    position: relative;
+    overflow: hidden;
+}
+
+/* الوسم الصغير فوق الصورة */
+.category-tag {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: var(--secondary);
+    color: #0c213a;
+    padding: 4px 12px;
+    border-radius: 50px;
+    font-size: 0.75rem;
+    font-weight: bold;
+}
+
+/* تنسيق المدخلات */
+.form-control, .form-select {
+    border-radius: 10px;
+    padding: 12px;
+    border: 1px solid #ddd;
+}
+
+.form-control:focus {
+    border-color: var(--primary);
+    box-shadow: none;
+}
+.team-card {
+    transition: transform 0.3s ease;
+    border-bottom: 4px solid var(--primary);
+}
+
+.team-card:hover {
+    transform: translateY(-10px);
+}
+
+.policies-section {
+    background: linear-gradient(135deg, #1a1a1a 0%, #333 100%);
+}
